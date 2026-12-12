@@ -1,0 +1,4 @@
+interface:
+  display_name: "像管理公司一样管理你的对话"
+  short_description: "让 A1 协调普通 ChatGPT 调研、Codex 本地工作与项目交接"
+  default_prompt: "请用 $project-coordinator 担任 A1，按需新建本主题专用的普通 ChatGPT 和 Codex 子聊天，给这些聊天派单、追问并读取结果，由你向我交付。"
