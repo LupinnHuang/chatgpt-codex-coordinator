@@ -1,0 +1,26 @@
+{
+  "topic": "虚构示例：将资料核对结果转成可读回的文件",
+  "tasks": [
+    {
+      "id": "A1", "parent": null, "title": "整合研究和执行结果",
+      "needs": [], "status": "running", "binding": {"kind": "current", "ref": "current"}
+    },
+    {
+      "id": "A2", "parent": "A1", "order_id": "example-research-r1", "title": "主管公开资料调研",
+      "needs": [], "status": "running", "binding": {"kind": "codex-chat", "ref": "example-research-lead"}
+    },
+    {
+      "id": "A3", "parent": "A1", "order_id": "example-delivery-r1", "title": "主管本地制作与验收",
+      "needs": [], "status": "running", "binding": {"kind": "codex-chat", "ref": "example-delivery-lead"}
+    },
+    {
+      "id": "B1", "parent": "A2", "order_id": "example-table-r1", "title": "核对逗号和双引号的写法",
+      "needs": [], "status": "accepted", "binding": {"kind": "chatgpt-chat", "ref": "example-research-chat"},
+      "evidence": "演示记录：A2 查阅 RFC 4180 第 2 节并核对了 B1 给出的两列样例。"
+    },
+    {
+      "id": "A4", "parent": "A3", "order_id": "example-csv-r1", "title": "根据 B1 给出的样例生成本地文件并读回",
+      "needs": ["B1"], "status": "planned"
+    }
+  ]
+}
