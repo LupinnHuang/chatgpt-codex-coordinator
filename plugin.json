@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chat-coordinator",
+  "version": "1.0.0",
+  "description": "在一个主题里协调 ChatGPT 调研和 Codex 本地执行，跟踪工单、核对交付，需求变化时找到需要返工的部分。",
+  "author": {
+    "name": "LupinnHuang",
+    "url": "https://github.com/LupinnHuang"
+  },
+  "homepage": "https://github.com/LupinnHuang/chatgpt-codex-coordinator",
+  "repository": "https://github.com/LupinnHuang/chatgpt-codex-coordinator",
+  "license": "MIT",
+  "keywords": ["项目统筹", "跨聊天协作", "工作交接", "验收", "task coordination"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "像管理公司一样管理你的对话",
+        "shortDescription": "把调研、执行和验收交给同一个项目负责人",
+        "longDescription": "在一个聊天里说清目标，让 A1 安排调研、交接和验收。你改了要求，它会沿着台账找出受影响的交付。也可以直接用随附的示例演练，不用新建聊天。跨聊派单需要你的授权和客户端提供的聊天工具。可选的本地台账检查器需要 Python 3.9 或更高版本。",
+        "developerName": "LupinnHuang",
+        "category": "Productivity",
+        "capabilities": ["安排项目分工", "生成工单草稿", "核对交付版本", "恢复中断的任务"],
+        "websiteURL": "https://github.com/LupinnHuang/chatgpt-codex-coordinator",
+        "defaultPrompt": [
+          "用插件自带的示例台账演练一次。告诉我谁能开工，给我看工单草稿，不新建聊天也不发送消息。",
+          "把我接下来给你的项目拆成调研、制作和验收任务。先列出谁负责、需要哪些输入，以及哪些事可以同时做。",
+          "接着上次的台账往下做。先检查哪些结果已过期、哪些工单还在执行，再列出需要我决定的事项。"
+        ],
+        "brandColor": "#000000",
+        "brandColorDark": "#FFFFFF",
+        "composerIcon": "./assets/coordinator.svg",
+        "logo": "./assets/coordinator.svg"
+      }
+    }
+  }
+}
