@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>对话统筹</title>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="#000000"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 59v9m-30 16v-7a7 7 0 0 1 7-7h46a7 7 0 0 1 7 7v7"/>
+    <path fill="#FFFFFF" d="M48 21h32a8 8 0 0 1 8 8v18a8 8 0 0 1-8 8H71l-7 7-7-7h-9a8 8 0 0 1-8-8V29a8 8 0 0 1 8-8Z"/>
+    <path stroke="#000000" d="m54 38 7 7 13-14"/>
+    <path fill="#FFFFFF" stroke-width="3" d="M24 83h20a6 6 0 0 1 6 6v9a6 6 0 0 1-6 6H31l-9 6v-6a6 6 0 0 1-4-6v-9a6 6 0 0 1 6-6Zm80 0H84a6 6 0 0 0-6 6v9a6 6 0 0 0 6 6h13l9 6v-6a6 6 0 0 0 4-6v-9a6 6 0 0 0-6-6Z"/>
+  </g>
+</svg>
