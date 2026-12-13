@@ -1,0 +1,20 @@
+{
+  "name": "lupinn-tools",
+  "interface": {
+    "displayName": "LupinnHuang · 对话统筹"
+  },
+  "plugins": [
+    {
+      "name": "chat-coordinator",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
